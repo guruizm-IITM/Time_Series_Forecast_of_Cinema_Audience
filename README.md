@@ -30,28 +30,6 @@ Despite these obstacles, several model families were tested.
 
 ---
 
-## 📸 Dataset Visuals & Diagnostics
-
-### Daily POS Sales (CinePOS)
-![CinePOS Daily Sales](CinePOS_daily_sales.jpg)
-
-### BookNow Daily Visits
-![BookNow Daily Visits](Booknow_daily_visits.jpg)
-
-### Visits vs Online Bookings
-![Visits vs Online Bookings](Visits_vs_Online_bookings.jpg)
-
-### Forecast vs Actual (Validation)
-![Forecast vs Actual](Forecast_vs_actual.jpg)
-
-### Diagnostics Panel
-![Diagnostics](daignostics.jpg)
-
-### Top 15 Most Important Features
-![Top 15 Features](Top_15_features.jpg)
-
----
-
 ## 🧠 Approaches Attempted
 
 A variety of methods were attempted throughout this project:
